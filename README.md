@@ -31,14 +31,6 @@ While I love exploring the broader tech ecosystem, **Java** is my primary langua
 
 ---
 
-### 💡 Featured Work
-Here are a couple of areas where I've been applying my skills *(replace these placeholders with links to your favorite public repos!)*:
-
-- **Full-Stack & Web Platforms:** Designing and developing custom web applications from concept to deployment, focusing on strong backend logic and smooth user experiences.
-- **Custom Utilities & Tools:** Building practical Java-based tools and automation scripts to solve everyday technical challenges.
-
----
-
 ### 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SammuVS&show_icons=true&theme=tokyonight)
